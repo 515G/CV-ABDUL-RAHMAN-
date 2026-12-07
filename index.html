@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>السيرة الذاتية | عبدالرحمن الشديفات</title>
+<style>
+  :root {
+    --bg: #f6f7f5;
+    --surface: #ffffff;
+    --ink: #1b2a2f;
+    --muted: #5d6b70;
+    --line: #dfe4e2;
+    --accent: #0f6b5c;
+    --accent-soft: #e3f1ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1719;
+      --surface: #172124;
+      --ink: #e8efee;
+      --muted: #9fb0b3;
+      --line: #263438;
+      --accent: #4fc3ad;
+      --accent-soft: #1b2f2d;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", system-ui, sans-serif;
+    line-height: 1.8;
+    padding: 20px 16px 48px;
+  }
+  .page { max-width: 720px; margin: 0 auto; }
+  header {
+    border-inline-start: 5px solid var(--accent);
+    padding-inline-start: 16px;
+    margin: 24px 0 32px;
+  }
+  header h1 { font-size: 2rem; line-height: 1.3; }
+  header .role { color: var(--accent); font-weight: 600; font-size: 1.1rem; margin-top: 4px; }
+  header .en { color: var(--muted); font-size: .95rem; direction: ltr; text-align: right; }
+  section { margin-bottom: 32px; }
+  h2 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+  }
+  p { color: var(--ink); }
+  .item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+  }
+  .item h3 { font-size: 1.05rem; }
+  .item .meta { color: var(--muted); font-size: .9rem; margin-bottom: 4px; }
+  .item a { color: var(--accent); font-weight: 600; word-break: break-all; }
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+  .skills li {
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: .95rem;
+    font-weight: 600;
+    direction: ltr;
+  }
+  .contact { list-style: none; }
+  .contact li { padding: 6px 0; border-bottom: 1px dashed var(--line); }
+  .contact span { color: var(--muted); margin-inline-end: 8px; }
+  .contact a { color: var(--accent); direction: ltr; unicode-bidi: embed; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 40px; }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <h1>عبدالرحمن الشديفات</h1>
+    <div class="en">Abdul Rahman Alshdaifat</div>
+    <div class="role">مطوّر تطبيقات ويب</div>
+  </header>
+
+  <section>
+    <h2>نبذة عني</h2>
+    <p>
+      مطوّر ويب من الأردن، بني تطبيقات عملية للمستخدمين وأصحاب المحلات
+      في الأردن، ضمن منظومة CliQ. بشتغل على تطبيقات خفيفة وسريعة وسهلة
+      الاستخدام من الموبايل.
+    </p>
+  </section>
+
+  <section>
+    <h2>المشاريع</h2>
+
+    <div class="item">
+      <h3>سجل الديون</h3>
+      <div class="meta">تطبيق ويب لأصحاب المحلات الصغيرة</div>
+      <p>نظام لتسجيل ومتابعة ديون الزبائن بشكل بسيط ومنظّم للمحلات في الأردن.</p>
+      <a href="https://515g.github.io/Cash" target="_blank" rel="noopener">515g.github.io/Cash</a>
+    </div>
+
+    <div class="item">
+      <h3>نَسيم</h3>
+      <div class="meta">تطبيق طقس بصفحة واحدة</div>
+      <p>تطبيق ويب لعرض حالة الطقس بواجهة نظيفة وسريعة.</p>
+      <a href="https://515g.github.io/wither" target="_blank" rel="noopener">515g.github.io/wither</a>
+    </div>
+
+    <div class="item">
+      <h3>لعبة مزايين</h3>
+      <div class="meta">لعبة موبايل</div>
+      <p>لعبة مسابقات جمال خيل، النموذج التجريبي الأول جاهز للعب.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>المهارات</h2>
+    <ul class="skills">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Firebase</li>
+      <li>GitHub Pages</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>التعليم</h2>
+    <div class="item">
+      <h3>طالب جامعي</h3>
+      <div class="meta">اكتب اسم الجامعة والتخصص هون</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>التواصل</h2>
+    <ul class="contact">
+      <li><span>الموقع:</span> الأردن</li>
+      <li><span>GitHub:</span> <a href="https://github.com/515g" target="_blank" rel="noopener">github.com/515g</a></li>
+      <li><span>البريد:</span> <a href="mailto:you@example.com">you@example.com</a></li>
+    </ul>
+  </section>
+
+  <footer>عبدالرحمن الشديفات</footer>
+</main>
+</body>
+</html>
